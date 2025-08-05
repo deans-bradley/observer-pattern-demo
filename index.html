@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observer Pattern Counter</title>
+    <link rel="stylesheet" href="./css/pico.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="./js/jquery-v3-7-1.js"></script>
+</head>
+<body>
+    <header class="container">
+        <hgroup>
+            <h1>Observer Pattern Playground</h1>
+            <p>Click the buttons and watch how all observers automatically get notified when the counter state changes!</p>
+        </hgroup>
+    </header>
+
+    <main class="container">
+        <section class="container">
+            <article>
+                <header>
+                    <h2>Counter App</h2>
+                </header>
+                <p id="counter-display">0</p>
+                <footer>
+                    <button id="increment-btn">
+                        <i class="fa fa-plus"></i>
+                    </button>
+                    <button id="decrement-btn">
+                        <i class="fa fa-minus"></i>
+                    </button>
+                    <button id="reset-btn" class="secondary">
+                        <i class="fa fa-refresh"></i>
+                    </button>
+                    <button id="add-ten-btn">Add 10</button>
+                </footer>
+            </article>
+        </section>
+
+        <section class="container">
+            <hgroup>
+                <h2>Observer Outputs</h2>
+                <p>Each observer automatically reacts to state changes</p>
+            </hgroup>
+            
+            <h4>Display Observer</h4>
+            <article>
+                <p id="display-log" class="observer-output">Waiting for state changes...</p>
+            </article>
+
+            <h4>Console Observer</h4>
+            <article>
+                <p id="console-log" class="observer-output">Waiting for state changes...</p>
+            </article>
+            
+            <h4>Theme Observer</h4>
+            <article>
+                <p id="theme-log" class="observer-output">Waiting for state changes...</p>
+            </article>
+            
+            <h4>Stats Observer</h4>
+            <article>
+                <p id="stats-log" class="observer-output">Waiting for state changes...</p>
+            </article>
+            
+        </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
