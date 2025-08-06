@@ -18,7 +18,7 @@ The Observer Pattern is like a **newsletter subscription system**:
   - **Console Observer**: Shows console-like output
   - **Theme Observer**: Changes colors based on positive/negative/zero values
   - **Stats Observer**: Tracks statistics and action history
-- **Automatic UI Updates**: All components update automatically when state changes
+- **Automatic UI Updates**: All components update automatically when the state changes
 - **Clean Architecture**: Separation of concerns with state management and UI rendering
 
 ## Tech Stack
@@ -44,7 +44,7 @@ observer-pattern-demo/
 
 1. **Clone the repository**:
    ```bash
-   git clone [your-repo-url]
+   git clone https://github.com/deans-bradley/observer-pattern-demo
    cd observer-pattern-demo
    ```
 
@@ -77,13 +77,13 @@ const StateManager = {
   
   setState(updates) {
     Object.assign(this.data, updates);
-    this.notify(); // 🚨 Auto-notify all observers!
+    this.notify(); // Auto-notify all observers!
   }
 };
 ```
 
 ### Observers (The Subscribers)
-Four different functions that automatically get called when state changes:
+Four different functions that automatically get called when the state changes:
 - `displayObserver()` - Updates counter display
 - `consoleObserver()` - Shows console output
 - `themeObserver()` - Changes visual theme
